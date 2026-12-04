@@ -26,7 +26,7 @@ i'm interested in economics and wanted to work with real macro data instead of o
 
 ## data currently in it
 
-4 indicators, 1,573 readings, 3 sources.
+as of december 2026: 4 indicators, 1,573 readings, 3 sources.
 
 | indicator | source | country | range | readings |
 |---|---|---|---|---|
